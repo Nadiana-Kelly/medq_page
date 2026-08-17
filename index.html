@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pesquisa MedQ — Guia do voluntário</title>
+  <meta name="description" content="Bem-vindo(a) à pesquisa de mestrado do MedQ. Siga o passo a passo para configurar o smartwatch, instalar o aplicativo e participar da competição." />
+  <meta name="theme-color" content="#0f766e" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite" aria-hidden="true">
+    <symbol id="i-watch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="7" y="6.5" width="10" height="11" rx="2.4"/>
+      <path d="M9 6.5V4.2a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1V6.5M9 17.5v2.3a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1v-2.3"/>
+      <path d="M10 12h2.2l.8-1.6.9 3.2L15.2 12H16"/>
+    </symbol>
+    <symbol id="i-heart-rate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 12h3.2l1.6-4 2.4 8 1.8-4H21"/>
+    </symbol>
+    <symbol id="i-steps" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7.2 20.2c1.4-2.6 1.2-4.8-.2-6.2M16.8 20.2c1.4-2.6 1.2-4.8-.2-6.2"/>
+      <ellipse cx="8.2" cy="9.2" rx="2.1" ry="3.1" transform="rotate(-18 8.2 9.2)"/>
+      <ellipse cx="15.4" cy="8.2" rx="2.1" ry="3.1" transform="rotate(12 15.4 8.2)"/>
+    </symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3s5 5.2 5 9.2A5 5 0 0 1 7 12.4C7 9.4 10.2 7.2 12 3Z"/>
+      <path d="M12 21a4.2 4.2 0 0 0 4.2-4.2c0-2.2-1.8-3.8-4.2-6.2-2.4 2.4-4.2 4-4.2 6.2A4.2 4.2 0 0 0 12 21Z"/>
+    </symbol>
+    <symbol id="i-distance" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 17.5 9.2 6.5 14 17.5 19.5 8.2"/>
+      <circle cx="19.5" cy="8.2" r="1.3"/>
+    </symbol>
+    <symbol id="i-sleep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M15.6 4.8A7.4 7.4 0 1 0 19.2 16 6.2 6.2 0 0 1 15.6 4.8Z"/>
+    </symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 14.5h3.2l2-6.5 3.2 12 2.4-8.2H20"/>
+    </symbol>
+    <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="8" r="3.2"/>
+      <path d="M5.4 19.2a6.6 6.6 0 0 1 13.2 0"/>
+    </symbol>
+    <symbol id="i-doctor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="10" cy="7" r="2.8"/>
+      <path d="M4.8 19.4c.5-3.2 2.6-5 5.2-5s4.7 1.8 5.2 5"/>
+      <path d="M17.2 6.2v6.4M14 9.4h6.4"/>
+    </symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="5" y="11" width="14" height="9" rx="2"/>
+      <path d="M8.2 11V8.2a3.8 3.8 0 0 1 7.6 0V11"/>
+    </symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3.5" y="6" width="17" height="12" rx="2"/>
+      <path d="m4.2 7.2 7.8 6.2 7.8-6.2"/>
+    </symbol>
+    <symbol id="i-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="8" cy="14" r="3.4"/>
+      <path d="M11.2 14H20v2.4M16.4 14v2.4"/>
+    </symbol>
+    <symbol id="i-sync" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 12a8 8 0 0 0-13.8-5.5L4 9"/>
+      <path d="M4 4v5h5M4 12a8 8 0 0 0 13.8 5.5L20 15"/>
+      <path d="M20 20v-5h-5"/>
+    </symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 4.4 3.6 19.2h16.8L12 4.4Z"/>
+      <path d="M12 10v4.2M12 16.8h.01"/>
+    </symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6.4 16.6V11a5.6 5.6 0 0 1 11.2 0v5.6"/>
+      <path d="M5 16.6h14"/>
+      <path d="M10 19.2a2 2 0 0 0 4 0"/>
+    </symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="7.4" y="3.4" width="9.2" height="17.2" rx="2.2"/>
+      <path d="M11 17.8h2"/>
+    </symbol>
+    <symbol id="i-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="18" cy="5.5" r="2.2"/>
+      <circle cx="6" cy="12" r="2.2"/>
+      <circle cx="18" cy="18.5" r="2.2"/>
+      <path d="m8 13.1 7.8 4.3M15.8 6.6 8 10.9"/>
+    </symbol>
+    <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="8.2"/>
+      <path d="M12 10.6V17M12 7.4h.01"/>
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="8.2"/>
+      <path d="M12 7.6V12l3 2"/>
+    </symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 19.2h16M7 16.4V9.6M12 16.4V5.8M17 16.4v-4"/>
+    </symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8 4h8v4.6a4 4 0 0 1-8 0V4Z"/>
+      <path d="M8 6.2H5.6A2.6 2.6 0 0 0 8.2 9M16 6.2h2.4A2.6 2.6 0 0 1 15.8 9"/>
+      <path d="M12 12.6V16M9 20h6M10.4 16h3.2v4h-3.2z"/>
+    </symbol>
+    <symbol id="i-focus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="7.4"/>
+      <circle cx="12" cy="12" r="2.2"/>
+      <path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4"/>
+    </symbol>
+    <symbol id="i-rocket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3c3.4 2.2 6.5 7.2 6.5 11.2A6.5 6.5 0 0 1 5.5 14.2C5.5 10.2 8.6 5.2 12 3Z"/>
+      <circle cx="12" cy="11.2" r="1.8"/>
+      <path d="M9.2 16.4 8 20.4l4-1.4 4 1.4-1.2-4"/>
+    </symbol>
+    <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 4v11M8 11.5 12 15.5 16 11.5"/>
+      <path d="M5 19h14"/>
+    </symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="6" y="5" width="12" height="16" rx="2"/>
+      <path d="M9 5.2V4.4A1.4 1.4 0 0 1 10.4 3h3.2A1.4 1.4 0 0 1 15 4.4v.8"/>
+      <path d="M9 11h6M9 14.5h6M9 18h4"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="8.2"/>
+      <path d="m8.4 12.2 2.4 2.4 4.8-5.2"/>
+    </symbol>
+    <symbol id="i-connect" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8.4 13.6a3.6 3.6 0 1 1 0-5.1l7.2-4.2a3.6 3.6 0 1 1 1.8 3.1L10.2 11.6"/>
+      <path d="M15.6 10.4a3.6 3.6 0 1 1 0 5.1l-7.2 4.2a3.6 3.6 0 1 1-1.8-3.1l7.2-4.2"/>
+    </symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8.2 11.2V6.4a1.6 1.6 0 0 1 3.2 0v3.4"/>
+      <path d="M11.4 9.6V5.8a1.6 1.6 0 0 1 3.2 0v4.2"/>
+      <path d="M14.6 10V7.2a1.6 1.6 0 1 1 3.2 0v7.4c0 3.2-2.2 5.6-5.6 5.6-2.2 0-4-.8-5.4-2.4L5.2 15a1.3 1.3 0 0 1 1.8-1.8l1.2 1.1"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="MedQ — início">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="36" height="36">
+            <rect width="64" height="64" rx="16" fill="currentColor"/>
+            <path d="M12 33h8l4.5-12 7 22 5-12h15.5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="50" cy="33" r="3.2" fill="#99f6e4"/>
+          </svg>
+        </span>
+        <span class="brand-text">MedQ</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Abrir menu</span>
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Seções da página">
+        <a href="#inicio">Início</a>
+        <a href="#passo-1">Passo a passo</a>
+        <a href="#passo-2">Questionários</a>
+        <a href="#passo-7">Desafio</a>
+        <a class="nav-cta" href="#passo-1">Começar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio">
+      <div class="hero-pattern" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Pesquisa de mestrado · Saúde e tecnologia</p>
+          <h1>Bem-vindo(a) à pesquisa do MedQ!</h1>
+          <p class="lead">
+            Olá! Seja muito bem-vindo(a) à pesquisa como voluntário(a) do MedQ.
+          </p>
+          <p>
+            Primeiramente, quero dizer que estou muito feliz com a sua participação.
+            Muito obrigada por contribuir diretamente para o desenvolvimento da ciência e das pesquisas nas áreas de saúde e tecnologia!
+          </p>
+          <p>
+            Durante os próximos meses, o MedQ irá acompanhar algumas informações relacionadas à sua saúde e atividades.
+            Para que tudo funcione corretamente, é importante seguir os passos abaixo com atenção.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-light" href="#passo-1">
+              <svg class="btn-icon"><use href="#i-rocket"></use></svg>
+              Vamos começar?
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-panel reveal" aria-label="Resumo da participação">
+          <div class="pulse-card">
+            <svg class="pulse-line" viewBox="0 0 280 80" fill="none" aria-hidden="true">
+              <path d="M0 40 H40 L52 40 L64 18 L80 62 L96 40 H140 L152 28 L168 52 L184 40 H280" />
+            </svg>
+            <p class="pulse-label">Acompanhamento de saúde em andamento</p>
+          </div>
+          <ul class="hero-stats">
+            <li>
+              <strong><svg><use href="#i-hand"></use></svg></strong>
+              <span>dados na palma da mão</span>
+            </li>
+            <li>
+              <strong><svg><use href="#i-clipboard"></use></svg></strong>
+              <span>questionários de saúde</span>
+            </li>
+            <li>
+              <strong><svg><use href="#i-trophy"></use></svg></strong>
+              <span>competição pelo prêmio</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+      <div class="wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 72" preserveAspectRatio="none">
+          <path d="M0 24C240 64 480 72 720 48C960 24 1200 8 1440 32V72H0V24Z" fill="#ffffff"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="step-section" id="passo-1">
+      <div class="container step-layout">
+        <header class="step-header reveal">
+          <span class="step-badge">Passo 1</span>
+          <h2>
+            <span class="title-icon"><svg><use href="#i-watch"></use></svg></span>
+            Configure o seu smartwatch
+          </h2>
+          <p>Você sabe qual aplicativo é utilizado para acompanhar os dados do seu smartwatch?</p>
+        </header>
+
+        <div class="content-stack">
+          <article class="panel reveal">
+            <p>
+              Cada marca possui o seu próprio aplicativo. Por exemplo, alguns relógios da Xiaomi utilizam o aplicativo
+              <strong>Mi Fitness</strong>.
+            </p>
+            <p>É por meio desse aplicativo que você normalmente consegue visualizar informações registradas pelo relógio, como:</p>
+            <ul class="chip-list">
+              <li><svg><use href="#i-flame"></use></svg> Calorias</li>
+              <li><svg><use href="#i-distance"></use></svg> Distância percorrida</li>
+              <li><svg><use href="#i-activity"></use></svg> Exercícios e atividades físicas</li>
+              <li><svg><use href="#i-sleep"></use></svg> Informações sobre o sono</li>
+              <li><svg><use href="#i-heart-rate"></use></svg> Outros dados registrados pelo dispositivo</li>
+            </ul>
+          </article>
+
+          <article class="panel reveal">
+            <h3>
+              <span class="title-icon sm"><svg><use href="#i-share"></use></svg></span>
+              Ative o compartilhamento de dados
+            </h3>
+            <p>
+              No aplicativo utilizado pelo seu smartwatch, procure a opção que permite compartilhar dados de saúde com outros aplicativos.
+            </p>
+            <div class="callout callout-warning">
+              <strong><svg><use href="#i-alert"></use></svg> Atenção</strong>
+              <p>
+                Essa configuração pode estar localizada em lugares diferentes, dependendo da marca e do aplicativo do seu smartwatch.
+                Por isso, talvez seja necessário procurar nas configurações do aplicativo por opções relacionadas a
+                <em>compartilhamento</em>, <em>aplicativos conectados</em>, <em>serviços de terceiros</em> ou <em>Health Connect</em>.
+              </p>
+            </div>
+            <p>Ao encontrar essa opção, permita o compartilhamento dos seus dados com o <strong>Health Connect</strong>.</p>
+          </article>
+
+          <article class="panel panel-accent reveal">
+            <div class="hc-heading">
+              <span class="title-icon"><svg><use href="#i-connect"></use></svg></span>
+              <h3>Mas afinal, o que é o Health Connect?</h3>
+            </div>
+            <p>
+              O Health Connect é uma plataforma do Google que permite centralizar dados de saúde e atividades físicas
+              provenientes de diferentes aplicativos e dispositivos.
+            </p>
+            <p>
+              Por meio dele, diferentes aplicativos compatíveis podem compartilhar informações de forma controlada.
+              Você continua tendo controle sobre os seus dados e sobre quais permissões são concedidas, podendo revisar
+              ou revogar permissões quando desejar.
+            </p>
+          </article>
+
+          <div class="flow reveal" aria-label="Fluxo dos dados">
+            <div class="flow-item">
+              <svg><use href="#i-watch"></use></svg>
+              <strong>Smartwatch</strong>
+              <span>Registra os dados</span>
+            </div>
+            <span class="flow-arrow" aria-hidden="true">→</span>
+            <div class="flow-item">
+              <svg><use href="#i-phone"></use></svg>
+              <strong>App do relógio</strong>
+              <span>Envia para o Health Connect</span>
+            </div>
+            <span class="flow-arrow" aria-hidden="true">→</span>
+            <div class="flow-item">
+              <svg><use href="#i-connect"></use></svg>
+              <strong>Health Connect</strong>
+              <span>Centraliza com permissão</span>
+            </div>
+            <span class="flow-arrow" aria-hidden="true">→</span>
+            <div class="flow-item highlight">
+              <svg><use href="#i-heart-rate"></use></svg>
+              <strong>MedQ</strong>
+              <span>Acessa o que você autorizou</span>
+            </div>
+          </div>
+
+          <p class="resume reveal">
+            <strong>Resumindo:</strong> o seu smartwatch registra os dados → o aplicativo do relógio envia os dados para o Health Connect → o MedQ poderá acessar os dados para os quais você autorizou o compartilhamento.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="step-section alt" id="passo-2">
+      <div class="container step-layout">
+        <header class="step-header reveal">
+          <span class="step-badge">Passo 2</span>
+          <h2>
+            <span class="title-icon"><svg><use href="#i-clipboard"></use></svg></span>
+            Conheça o MedQ
+          </h2>
+          <p>Agora que o seu smartwatch está preparado, vamos falar sobre o MedQ!</p>
+        </header>
+
+        <div class="content-stack">
+          <article class="panel reveal">
+            <p>
+              O MedQ é um aplicativo desenvolvido para a criação e o gerenciamento de questionários relacionados à saúde.
+              Ele possui dois tipos de usuários:
+            </p>
+            <div class="split-cards">
+              <div class="mini-card">
+                <h3><svg><use href="#i-user"></use></svg> Paciente</h3>
+                <p>Pessoa que utiliza o aplicativo, responde aos questionários e compartilha, mediante autorização, dados de saúde.</p>
+              </div>
+              <div class="mini-card">
+                <h3><svg><use href="#i-doctor"></use></svg> Profissional de saúde</h3>
+                <p>Responsável pelo acompanhamento e gerenciamento das informações dentro do sistema.</p>
+              </div>
+            </div>
+            <p>
+              Como voluntário(a) desta pesquisa, você estará ajudando a testar o aplicativo e contribuir com dados importantes para o desenvolvimento da pesquisa.
+            </p>
+          </article>
+
+          <article class="panel reveal">
+            <h3>Durante a pesquisa, você responderá a dois questionários relacionados à saúde</h3>
+            <div class="quiz-grid">
+              <article class="quiz-card">
+                <svg class="quiz-icon"><use href="#i-clipboard"></use></svg>
+                <p class="quiz-code">GAD-7</p>
+                <h4>Questionário de ansiedade</h4>
+                <p class="quiz-freq"><svg><use href="#i-clock"></use></svg> Deve ser respondido a cada <strong>7 dias</strong>.</p>
+              </article>
+              <article class="quiz-card">
+                <svg class="quiz-icon"><use href="#i-clipboard"></use></svg>
+                <p class="quiz-code">PHQ-9</p>
+                <h4>Questionário de depressão</h4>
+                <p class="quiz-freq"><svg><use href="#i-clock"></use></svg> Deve ser respondido a cada <strong>14 dias</strong> (duas semanas).</p>
+              </article>
+            </div>
+            <div class="callout callout-info">
+              <strong><svg><use href="#i-info"></use></svg> Importante</strong>
+              <p>Manter os questionários em dia é fundamental para a sua participação na pesquisa!</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="step-section" id="passo-3">
+      <div class="container step-layout">
+        <header class="step-header reveal">
+          <span class="step-badge">Passo 3</span>
+          <h2>
+            <span class="title-icon"><svg><use href="#i-download"></use></svg></span>
+            Instale o MedQ
+          </h2>
+          <p>Para participar da pesquisa, você receberá um APK do MedQ para instalar em seu celular Android.</p>
+        </header>
+        <div class="content-stack">
+          <article class="panel reveal">
+            <p>
+              Como o MedQ ainda está em desenvolvimento e poderá receber novas funcionalidades e melhorias,
+              ele ainda não está disponível na Play Store neste momento.
+            </p>
+            <div class="callout callout-success">
+              <strong><svg><use href="#i-check"></use></svg> Pode ficar tranquilo(a)!</strong>
+              <p>
+                O aplicativo será utilizado exclusivamente conforme as informações apresentadas a você durante a pesquisa
+                e as autorizações concedidas por você.
+              </p>
+            </div>
+          </article>
+          <article class="panel reveal">
+            <h3>
+              <span class="title-icon sm"><svg><use href="#i-sync"></use></svg></span>
+              O aplicativo poderá receber atualizações
+            </h3>
+            <p>
+              Como o MedQ está em desenvolvimento, novas versões poderão ser disponibilizadas durante os próximos meses.
+            </p>
+            <p>
+              Por isso, poderá ser necessário instalar uma nova versão do APK futuramente.
+              Caso isso aconteça, você receberá as orientações necessárias.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="step-section alt" id="passo-4">
+      <div class="container step-layout">
+        <header class="step-header reveal">
+          <span class="step-badge">Passo 4</span>
+          <h2>
+            <span class="title-icon"><svg><use href="#i-lock"></use></svg></span>
+            Crie a sua conta
+          </h2>
+          <p>Após instalar o aplicativo, você deverá criar uma conta.</p>
+        </header>
+        <div class="content-stack">
+          <div class="tips-grid reveal">
+            <article class="panel">
+              <h3><svg><use href="#i-mail"></use></svg> E-mail</h3>
+              <p>Utilize um e-mail que você acessa com frequência.</p>
+            </article>
+            <article class="panel">
+              <h3><svg><use href="#i-key"></use></svg> Senha</h3>
+              <p>Escolha uma senha que você tenha certeza de que conseguirá lembrar.</p>
+            </article>
+          </div>
+          <div class="callout callout-warning reveal">
+            <strong><svg><use href="#i-alert"></use></svg> Uma dica importante</strong>
+            <p>
+              A funcionalidade de recuperação de senha ainda está em desenvolvimento.
+              Então, por enquanto, nada de esquecer a senha, hein? Hehe!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="step-section" id="passo-5">
+      <div class="container step-layout">
+        <header class="step-header reveal">
+          <span class="step-badge">Passo 5</span>
+          <h2>
+            <span class="title-icon"><svg><use href="#i-connect"></use></svg></span>
+            Conecte o MedQ ao Health Connect
+          </h2>
+          <p>Na primeira vez que você entrar no MedQ, será solicitado que você conceda permissões relacionadas ao Health Connect.</p>
+        </header>
+        <div class="content-stack">
+          <article class="panel reveal">
+            <p>Lembra dele? É aqui que ele entra em ação!</p>
+            <p>Será importante autorizar o acesso aos dados necessários para a pesquisa, como, por exemplo:</p>
+            <ul class="chip-list">
+              <li><svg><use href="#i-flame"></use></svg> Calorias</li>
+              <li><svg><use href="#i-distance"></use></svg> Distância</li>
+              <li><svg><use href="#i-activity"></use></svg> Exercícios e atividades físicas</li>
+              <li><svg><use href="#i-sleep"></use></svg> Sono</li>
+              <li><svg><use href="#i-chart"></use></svg> Outros dados disponíveis e solicitados pelo aplicativo</li>
+            </ul>
+            <div class="callout callout-warning">
+              <strong><svg><use href="#i-alert"></use></svg> Atenção</strong>
+              <p>
+                Para que a pesquisa consiga coletar as informações necessárias, leia as permissões apresentadas pelo MedQ
+                e conceda acesso a todos os dados que o Health Connect permitir.
+              </p>
+            </div>
+            <p>Essas informações são muito importantes para o desenvolvimento do estudo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="step-section alt" id="passo-6">
+      <div class="container step-layout">
+        <header class="step-header reveal">
+          <span class="step-badge">Passo 6</span>
+          <h2>
+            <span class="title-icon"><svg><use href="#i-check"></use></svg></span>
+            Confirme que concluiu a configuração
+          </h2>
+          <p>Pronto!</p>
+        </header>
+        <div class="content-stack">
+          <article class="panel highlight-panel reveal">
+            <p>
+              Depois de concluir todos os passos anteriores, responda à mensagem da pesquisadora confirmando que realizou a configuração.
+            </p>
+            <p>
+              Após a confirmação, você receberá acesso aos seus questionários de saúde dentro do MedQ.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="challenge" id="passo-7">
+      <div class="container">
+        <header class="challenge-header reveal">
+          <span class="step-badge light">Passo 7</span>
+          <h2>
+            <span class="title-icon"><svg><use href="#i-rocket"></use></svg></span>
+            Agora é hora do desafio!
+          </h2>
+          <p>Agora começa oficialmente a sua participação!</p>
+        </header>
+        <article class="challenge-card reveal">
+          <p>
+            Durante a pesquisa, quanto mais dados você conseguir registrar e compartilhar corretamente e quanto mais
+            manter os questionários em dia, melhor será a sua participação na competição pelo prêmio.
+          </p>
+          <h3>Então, não esqueça:</h3>
+          <ul class="checklist">
+            <li><svg><use href="#i-watch"></use></svg> Utilize o seu smartwatch regularmente.</li>
+            <li><svg><use href="#i-sync"></use></svg> Verifique se os dados continuam sendo sincronizados.</li>
+            <li><svg><use href="#i-clipboard"></use></svg> Responda aos questionários dentro do prazo.</li>
+            <li><svg><use href="#i-bell"></use></svg> Fique atento(a) às mensagens e possíveis atualizações do aplicativo.</li>
+            <li><svg><use href="#i-focus"></use></svg> Foco!</li>
+          </ul>
+          <p>
+            Sua participação é extremamente importante para esta pesquisa.
+            Cada dado e cada resposta contribuem para o desenvolvimento e a avaliação do MedQ.
+          </p>
+          <p class="thanks">
+            <svg><use href="#i-trophy"></use></svg>
+            Muito obrigada por fazer parte disso! Agora é com você. Boa sorte na competição!
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>MedQ</strong> · Pesquisa de mestrado em saúde e tecnologia</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
